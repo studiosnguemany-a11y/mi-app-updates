@@ -1,0 +1,14 @@
+
+{
+  "app": "Fix Piano",
+  "appId": "fix-piano",
+  "channel": "stable",
+  "version": "1.0.0",
+  "minimumClientVersion": "1.0.0",
+  "releaseDate": "2027-01-01",
+  "releaseNotes": [
+    "Inicio del sistema OTA de Fix Piano",
+    "Preparación para actualizaciones de módulos"
+  ],
+  "files": []
+}
