@@ -1,0 +1,303 @@
+/* =========================================================
+   Fix Piano — 5 Interfaces Distintas (themes.css)
+   1. kawaii  -> GRATIS (Base Kawaii 3D)
+   2. arcade  -> PRO (Cyber Arcade / Synthwave Angular)
+   3. vinyl   -> PRO (Vinyl Editorial / Revista Analógica)
+   4. bento   -> PRO (Glass Bento OS / Isla Dinámica)
+   5. comic   -> PRO (Pop Manga / Neo-Brutalismo)
+   ========================================================= */
+
+/* ── 1. KAWAII 3D (GRATIS / BASE) ────────────────────────── */
+body[data-ui="kawaii"] {
+  --bg-main: radial-gradient(circle at 20% 0%, #3d1d5e 0%, #1d1033 55%, #120922 100%);
+  --card-bg: linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.04));
+  --card-border: 1px solid rgba(255, 192, 226, 0.25);
+  --card-radius: 26px;
+  --accent: #ff8ec7;
+  --accent-2: #ffd37a;
+  --text-main: #fff5fb;
+  --text-sub: #d7b7d9;
+  --btn-radius: 999px;
+}
+
+/* ── 2. CYBER ARCADE (PRO) — Angular, Neón, Biselado ─────── */
+body[data-ui="arcade"] {
+  --bg-main:
+    linear-gradient(rgba(0, 245, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 0, 160, 0.06) 1px, transparent 1px),
+    linear-gradient(180deg, #070312 0%, #12052b 100%);
+  --card-bg: rgba(12, 8, 28, 0.92);
+  --card-border: 2px solid #00f5ff;
+  --card-radius: 4px;
+  --accent: #00f5ff;
+  --accent-2: #ff2a85;
+  --text-main: #e6ffff;
+  --text-sub: #8ae8ff;
+  --btn-radius: 2px;
+  background: var(--bg-main) !important;
+  background-size: 28px 28px, 28px 28px, 100% 100% !important;
+  font-family: "Courier New", ui-monospace, monospace !important;
+  letter-spacing: 0.4px;
+}
+
+body[data-ui="arcade"] .card,
+body[data-ui="arcade"] .song,
+body[data-ui="arcade"] .kpi,
+body[data-ui="arcade"] .modal-box,
+body[data-ui="arcade"] .ny-card {
+  background: var(--card-bg) !important;
+  border: 1.5px solid #00f5ff !important;
+  border-radius: 0 !important;
+  clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px) !important;
+  box-shadow: inset 0 0 14px rgba(0, 245, 255, 0.14) !important;
+}
+
+body[data-ui="arcade"] button,
+body[data-ui="arcade"] .btn,
+body[data-ui="arcade"] .chip {
+  border-radius: 0 !important;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px) !important;
+  text-transform: uppercase !important;
+  font-weight: 800 !important;
+  letter-spacing: 1px !important;
+}
+
+body[data-ui="arcade"] .tabs,
+body[data-ui="arcade"] #bottomNav,
+body[data-ui="arcade"] .dock {
+  background: #090316 !important;
+  border-top: 2px solid #ff2a85 !important;
+  border-radius: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  margin: 0 !important;
+  max-width: 100% !important;
+}
+
+body[data-ui="arcade"] #tabPill {
+  background: linear-gradient(90deg, rgba(0,245,255,0.28), rgba(255,42,133,0.28)) !important;
+  border-radius: 0 !important;
+  border-bottom: 3px solid #00f5ff !important;
+}
+
+/* ── 3. VINYL EDITORIAL (PRO) — Minimalista, Disco, Revista */
+body[data-ui="vinyl"] {
+  --bg-main: #0f0e0c;
+  --card-bg: #171512;
+  --card-border: 1px solid #2e2923;
+  --card-radius: 0px;
+  --accent: #e07a5f;
+  --accent-2: #f4f1de;
+  --text-main: #f4f1de;
+  --text-sub: #a89f91;
+  --btn-radius: 2px;
+  background: #0f0e0c !important;
+  color: #f4f1de !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+body[data-ui="vinyl"] .card,
+body[data-ui="vinyl"] .kpi,
+body[data-ui="vinyl"] .modal-box,
+body[data-ui="vinyl"] .ny-card {
+  background: #171512 !important;
+  border: none !important;
+  border-top: 1px solid #3a342c !important;
+  border-bottom: 1px solid #2e2923 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body[data-ui="vinyl"] .song {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid #2c2721 !important;
+  border-radius: 0 !important;
+  padding-left: 4px !important;
+  padding-right: 4px !important;
+  box-shadow: none !important;
+}
+
+body[data-ui="vinyl"] button,
+body[data-ui="vinyl"] .btn {
+  border-radius: 2px !important;
+  background: #e07a5f !important;
+  color: #0f0e0c !important;
+  box-shadow: none !important;
+  font-family: Georgia, serif !important;
+  letter-spacing: 0.3px !important;
+}
+
+body[data-ui="vinyl"] .tabs,
+body[data-ui="vinyl"] #bottomNav,
+body[data-ui="vinyl"] .dock {
+  background: #0f0e0c !important;
+  border: none !important;
+  border-top: 1px solid #3a342c !important;
+  border-radius: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  margin: 0 !important;
+}
+
+body[data-ui="vinyl"] #tabPill {
+  background: transparent !important;
+  border-radius: 0 !important;
+  border-top: 2px solid #e07a5f !important;
+}
+
+/* ── 4. GLASS BENTO OS (PRO) — Isla Dinámica & Cuadrícula ── */
+body[data-ui="bento"] {
+  --bg-main: linear-gradient(160deg, #0b192c 0%, #102a43 50%, #061322 100%);
+  --card-bg: rgba(255, 255, 255, 0.08);
+  --card-border: 1px solid rgba(255, 255, 255, 0.16);
+  --card-radius: 22px;
+  --accent: #56ccf2;
+  --accent-2: #ffffff;
+  --text-main: #f0f8ff;
+  --text-sub: #a7c5e2;
+  --btn-radius: 16px;
+  background: var(--bg-main) !important;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif !important;
+}
+
+body[data-ui="bento"] .card,
+body[data-ui="bento"] .kpi,
+body[data-ui="bento"] .modal-box,
+body[data-ui="bento"] .ny-card {
+  background: rgba(255, 255, 255, 0.09) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  border-radius: 22px !important;
+  box-shadow: none !important;
+}
+
+body[data-ui="bento"] .songs-list,
+body[data-ui="bento"] #songList {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+}
+
+body[data-ui="bento"] .song {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 18px !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  padding: 12px !important;
+  box-shadow: none !important;
+}
+
+body[data-ui="bento"] .tabs,
+body[data-ui="bento"] #bottomNav,
+body[data-ui="bento"] .dock {
+  background: rgba(10, 22, 38, 0.92) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  border-radius: 999px !important;
+  margin: 0 18px 14px !important;
+  bottom: 10px !important;
+}
+
+body[data-ui="bento"] #tabPill {
+  background: rgba(86, 204, 242, 0.24) !important;
+  border: 1px solid rgba(86, 204, 242, 0.5) !important;
+  border-radius: 999px !important;
+}
+
+/* ── 5. POP MANGA / NEO-BRUTALISMO (PRO) ─────────────────── */
+body[data-ui="comic"] {
+  --bg-main: #fff4b8;
+  --card-bg: #ffffff;
+  --card-border: 3px solid #111111;
+  --card-radius: 10px;
+  --accent: #ff4d4d;
+  --accent-2: #ffe135;
+  --text-main: #111111;
+  --text-sub: #333333;
+  --btn-radius: 10px;
+  background: #fff4b8 !important;
+  color: #111111 !important;
+  font-family: "Trebuchet MS", "Arial Black", sans-serif !important;
+}
+
+body[data-ui="comic"] h1,
+body[data-ui="comic"] h2,
+body[data-ui="comic"] h3,
+body[data-ui="comic"] p,
+body[data-ui="comic"] span,
+body[data-ui="comic"] div {
+  color: #111111;
+}
+
+body[data-ui="comic"] .card,
+body[data-ui="comic"] .song,
+body[data-ui="comic"] .kpi,
+body[data-ui="comic"] .modal-box,
+body[data-ui="comic"] .ny-card {
+  background: #ffffff !important;
+  border: 3px solid #111111 !important;
+  border-radius: 10px !important;
+  box-shadow: 5px 5px 0 #111111 !important;
+}
+
+body[data-ui="comic"] button,
+body[data-ui="comic"] .btn,
+body[data-ui="comic"] .chip {
+  background: #ff4d4d !important;
+  color: #ffffff !important;
+  border: 2.5px solid #111111 !important;
+  border-radius: 10px !important;
+  box-shadow: 3px 3px 0 #111111 !important;
+  font-weight: 900 !important;
+}
+
+body[data-ui="comic"] .tabs,
+body[data-ui="comic"] #bottomNav,
+body[data-ui="comic"] .dock {
+  background: #ffe135 !important;
+  border: 3px solid #111111 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 5px 0 #111111 !important;
+  margin: 0 12px 12px !important;
+  bottom: 8px !important;
+}
+
+body[data-ui="comic"] #tabPill {
+  background: #ffffff !important;
+  border: 2.5px solid #111111 !important;
+  border-radius: 10px !important;
+}
+
+/* ── Selector de Interfaces (componente reutilizable) ────── */
+.ui-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.ui-picker-card {
+  padding: 12px;
+  border-radius: 14px;
+  border: 1.5px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.06);
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.25s cubic-bezier(.16,1,.3,1), opacity 0.25s ease;
+}
+
+.ui-picker-card:active {
+  transform: scale(0.96);
+}
+
+.ui-picker-card.active {
+  border-color: #ff8ec7;
+  background: rgba(255,142,199,0.18);
+}
+
+.ui-picker-card.locked {
+  opacity: 0.55;
+}
