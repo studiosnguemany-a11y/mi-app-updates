@@ -3,12 +3,24 @@
   "app": "Fix Piano",
   "appId": "fix-piano",
   "channel": "stable",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minimumClientVersion": "1.0.0",
   "releaseDate": "2027-01-01",
   "releaseNotes": [
-    "Inicio del sistema OTA de Fix Piano",
-    "Preparación para actualizaciones de módulos"
+    "Sistema OTA de Fix Piano",
+    "Actualización de módulos"
   ],
-  "files": []
+  "files": [
+    {
+      "name": "flow-25-pro.js",
+      "url": "https://mi-app-updates.pages.dev/flow-25-pro.js",
+      "sha256": "58cbaef9b38744deead61ed69711085ef211039d87730b5b51fc48339bdf0963"
+    },
+    {
+      "name": "catalog.js",
+      "url": "https://mi-app-updates.pages.dev/catalog.js",
+      "sha256": "ba79a79760f8e4111b01c1a0f9d4d7a7d01a6ca25092b751b6127ecb197111b8"
+    }
+  ]
 }
+
